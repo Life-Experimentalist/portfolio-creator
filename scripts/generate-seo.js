@@ -23,9 +23,10 @@ if (!fs.existsSync(DIST)) {
 	process.exit(1)
 }
 
-const SITE = (
-	process.env.SITE_URL || "https://life-experimentalist.github.io/portfolio-creator/"
-).replace(/\/?$/, "/")
+// new URL() lowercases the host, so it matches the Search Console property
+const SITE = new URL(
+	process.env.SITE_URL || "https://life-experimentalist.github.io/portfolio-creator/",
+).href.replace(/\/?$/, "/")
 
 const CREDIT = {
 	author: "Krishna GSVV",
