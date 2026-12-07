@@ -168,6 +168,10 @@ export default function Landing({ hasDraft }) {
 							rel="noreferrer"
 						>
 							{CREDIT.author}
+						</a>{" "}
+						·{" "}
+						<a className="hover:text-accent hover:underline" href="https://vkrishna04.me">
+							Krishna GSVV
 						</a>
 					</p>
 				</div>
