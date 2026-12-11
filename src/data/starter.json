@@ -155,7 +155,7 @@
 		},
 		"useGitHubDescription": true,
 		"ignore": [],
-		"maxProjects": 25,
+		"maxProjects": 60,
 		"sortBy": "updated",
 		"sortOrder": "desc",
 		"showForks": false,
